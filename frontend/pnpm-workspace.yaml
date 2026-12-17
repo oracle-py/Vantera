@@ -1,0 +1,10 @@
+overrides:
+  rolldown: 1.2.1
+  shell-quote: ">=1.11.0"
+  cross-spawn: 7.1.2
+
+permissions:
+  "@tanstack/react-start":
+    skills: false
+  "@tanstack/router-plugin":
+    skills: false

@@ -1,0 +1,8 @@
+Vantera original Lovable source export
+
+Exported from project 470ea6dc-3388-451f-aab0-1bb57b3aed95.
+The Vantera_Original_Source folder contains original downloaded files with no source-code changes.
+Includes source components, CSS, project configuration, dependency lockfile, tests, favicon and three original WebP images.
+No local application build or dependency installation was performed.
+The original project uses TanStack Start and a Lovable Vite configuration package; hosting adaptation may be needed outside Lovable.
+Contact and gallery placeholders are retained exactly as in the project.
